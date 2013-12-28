@@ -11,5 +11,5 @@
 * 对于国外的观众和校友，如果你遇到了问题，请速度联系境外支持人员，采取如下联系方式：   
   E-Mail: <jeffbaichina@members.fsf.org>   
   QQ: 478553605   
-  Twitter: @华附直播   
+  Twitter: @jeffbaichina1 (华附直播)   
   此境外联系方式响应时间应小于 2 分钟。  
